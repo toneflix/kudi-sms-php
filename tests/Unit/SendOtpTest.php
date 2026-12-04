@@ -1,8 +1,8 @@
 <?php
 
-namespace ToneflixCode\KudiSmsPhp\Tests;
+namespace Toneflix\KudiSmsPhp\Tests;
 
-use ToneflixCode\KudiSmsPhp\SmsSender;
+use Toneflix\KudiSmsPhp\SmsSender;
 use ToneflixCode\MessagingInterface\Exceptions\SmsSendingException;
 
 test('Can Send Otp To Recipient', function () {

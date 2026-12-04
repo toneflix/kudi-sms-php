@@ -1,5 +1,5 @@
 {
-  "name": "toneflix-code/kudi-sms-php",
+  "name": "toneflix/kudi-sms-php",
   "description": "A PHP wrapper for KudiSMS.",
   "type": "library",
   "require": {
@@ -14,12 +14,12 @@
   "license": "MIT",
   "autoload": {
     "psr-4": {
-      "ToneflixCode\\KudiSmsPhp\\": "src/"
+      "Toneflix\\KudiSmsPhp\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "ToneflixCode\\KudiSmsPhp\\Tests\\": "tests"
+      "Toneflix\\KudiSmsPhp\\Tests\\": "tests"
     }
   },
   "authors": [

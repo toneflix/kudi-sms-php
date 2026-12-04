@@ -1,6 +1,6 @@
 <?php
 
-namespace  ToneflixCode\KudiSmsPhp;
+namespace  Toneflix\KudiSmsPhp;
 
 use ToneflixCode\MessagingInterface\Exceptions\InitializationException;
 use ToneflixCode\MessagingInterface\Exceptions\VoiceSendingException;
