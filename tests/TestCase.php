@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\KudiSmsPhp\Tests;
+namespace Toneflix\KudiSmsPhp\Tests;
 
 use PHPUnit\Framework\TestCase as BaseTestCase;
 

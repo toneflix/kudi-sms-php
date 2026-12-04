@@ -1,8 +1,8 @@
 <?php
 
-namespace ToneflixCode\KudiSmsPhp\Tests;
+namespace Toneflix\KudiSmsPhp\Tests;
 
-use ToneflixCode\KudiSmsPhp\VoiceSender;
+use Toneflix\KudiSmsPhp\VoiceSender;
 use ToneflixCode\MessagingInterface\Exceptions\VoiceSendingException;
 
 test('Can Send Voice Message', function () {
